@@ -9,11 +9,11 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@garmin/fitsdk": "21.222.0",
-    "@playwright/test": "1.65.1",
+    "@garmin/fitsdk": "21.223.0",
+    "@playwright/test": "1.65.2",
     "@tailwindcss/vite": "4.3.5",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
-    "vite": "8.4.0"
+    "vite": "8.4.1"
   }
 }
