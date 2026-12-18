@@ -10,10 +10,10 @@
   },
   "devDependencies": {
     "@garmin/fitsdk": "21.223.0",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/vite": "4.3.5",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.4"
   }
 }
